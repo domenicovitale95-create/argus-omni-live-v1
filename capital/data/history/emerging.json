@@ -1,6 +1,6 @@
 {
   "asset_id": "emerging",
-  "generated_at": "2026-11-30T21:11:59.092103+00:00",
+  "generated_at": "2026-12-01T10:40:13.653367+00:00",
   "frequency": "monthly_close",
   "data": [
     {
@@ -481,7 +481,7 @@
     },
     {
       "date": "2026-11-30",
-      "price": 59.74
+      "price": 59.76
     }
   ]
 }
