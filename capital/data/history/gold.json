@@ -1,6 +1,6 @@
 {
   "asset_id": "gold",
-  "generated_at": "2026-12-16T17:00:49.404049+00:00",
+  "generated_at": "2026-12-16T23:23:32.958178+00:00",
   "frequency": "monthly_close",
   "data": [
     {
@@ -485,7 +485,7 @@
     },
     {
       "date": "2026-12-16",
-      "price": 331.855
+      "price": 335.09
     }
   ]
 }
