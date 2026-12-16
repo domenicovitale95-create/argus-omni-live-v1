@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-15T11:19:35.679979+00:00",
+  "generated_at": "2026-12-16T05:51:12.655735+00:00",
   "data_quality": {
     "fresh_series": 18,
     "total_series": 18,
@@ -16,14 +16,14 @@
   },
   "global_market": {
     "status": "DEFENSIVE",
-    "score": 42,
+    "score": 41,
     "trend": "Stable →",
     "regime": "CORRECTION",
     "regime_confidence": "Medium",
     "components": {
       "trend_breadth": 30,
       "momentum": 31,
-      "volatility": 66,
+      "volatility": 62,
       "credit_proxy": 35,
       "rates": 64,
       "weights": {
@@ -52,7 +52,7 @@
     "what_changed": [
       {
         "event": "VIX changed",
-        "move": -11.36,
+        "move": 5.85,
         "why_it_matters": "Equity option-implied volatility changed, altering the short-term risk backdrop.",
         "affected_assets": [
           "equities",
@@ -120,14 +120,14 @@
     {
       "id": "europe",
       "label": "European Equities",
-      "score": 50,
+      "score": 49,
       "status": "EXPENSIVE / RISK HIGH",
       "evidence": "Strong"
     },
     {
       "id": "global_equity",
       "label": "Global Equities",
-      "score": 47,
+      "score": 46,
       "status": "EXPENSIVE / RISK HIGH",
       "evidence": "Strong"
     },
@@ -148,7 +148,7 @@
     {
       "id": "gold",
       "label": "Gold",
-      "score": 37,
+      "score": 38,
       "status": "EXPENSIVE / RISK HIGH",
       "evidence": "Strong"
     },
@@ -183,7 +183,7 @@
       "max_drawdown": -33.53,
       "source": "https://query1.finance.yahoo.com/v8/finance/chart/ACWI?range=10y&interval=1d&events=history&includeAdjustedClose=true",
       "last_update": "2026-12-14",
-      "delay_days": 1,
+      "delay_days": 2,
       "data_type": "OBSERVED_PROXY",
       "fresh": true,
       "label": "Global Equities",
@@ -206,7 +206,7 @@
       "max_drawdown": -34.1,
       "source": "https://query1.finance.yahoo.com/v8/finance/chart/SPY?range=10y&interval=1d&events=history&includeAdjustedClose=true",
       "last_update": "2026-12-14",
-      "delay_days": 1,
+      "delay_days": 2,
       "data_type": "OBSERVED_PROXY",
       "fresh": true,
       "label": "S&P 500",
@@ -229,7 +229,7 @@
       "max_drawdown": -35.62,
       "source": "https://query1.finance.yahoo.com/v8/finance/chart/QQQ?range=10y&interval=1d&events=history&includeAdjustedClose=true",
       "last_update": "2026-12-14",
-      "delay_days": 1,
+      "delay_days": 2,
       "data_type": "OBSERVED_PROXY",
       "fresh": true,
       "label": "Nasdaq 100",
@@ -252,7 +252,7 @@
       "max_drawdown": -41.57,
       "source": "https://query1.finance.yahoo.com/v8/finance/chart/VGK?range=10y&interval=1d&events=history&includeAdjustedClose=true",
       "last_update": "2026-12-14",
-      "delay_days": 1,
+      "delay_days": 2,
       "data_type": "OBSERVED_PROXY",
       "fresh": true,
       "label": "European Equities",
@@ -275,7 +275,7 @@
       "max_drawdown": -41.46,
       "source": "https://query1.finance.yahoo.com/v8/finance/chart/EEM?range=10y&interval=1d&events=history&includeAdjustedClose=true",
       "last_update": "2026-12-14",
-      "delay_days": 1,
+      "delay_days": 2,
       "data_type": "OBSERVED_PROXY",
       "fresh": true,
       "label": "Emerging Markets",
@@ -298,7 +298,7 @@
       "max_drawdown": -45.3,
       "source": "https://query1.finance.yahoo.com/v8/finance/chart/SMH?range=10y&interval=1d&events=history&includeAdjustedClose=true",
       "last_update": "2026-12-14",
-      "delay_days": 1,
+      "delay_days": 2,
       "data_type": "OBSERVED_PROXY",
       "fresh": true,
       "label": "Semiconductors",
@@ -321,7 +321,7 @@
       "max_drawdown": -34.89,
       "source": "https://query1.finance.yahoo.com/v8/finance/chart/GLD?range=10y&interval=1d&events=history&includeAdjustedClose=true",
       "last_update": "2026-12-14",
-      "delay_days": 1,
+      "delay_days": 2,
       "data_type": "OBSERVED_PROXY",
       "fresh": true,
       "label": "Gold",
@@ -344,7 +344,7 @@
       "max_drawdown": -27.74,
       "source": "https://query1.finance.yahoo.com/v8/finance/chart/IEF?range=10y&interval=1d&events=history&includeAdjustedClose=true",
       "last_update": "2026-12-14",
-      "delay_days": 1,
+      "delay_days": 2,
       "data_type": "OBSERVED_PROXY",
       "fresh": true,
       "label": "US Treasuries 7-10Y",
@@ -367,7 +367,7 @@
       "max_drawdown": -29.37,
       "source": "https://query1.finance.yahoo.com/v8/finance/chart/LQD?range=10y&interval=1d&events=history&includeAdjustedClose=true",
       "last_update": "2026-12-14",
-      "delay_days": 1,
+      "delay_days": 2,
       "data_type": "OBSERVED_PROXY",
       "fresh": true,
       "label": "Investment Grade Bonds",
@@ -390,7 +390,7 @@
       "max_drawdown": -0.7,
       "source": "https://query1.finance.yahoo.com/v8/finance/chart/BIL?range=10y&interval=1d&events=history&includeAdjustedClose=true",
       "last_update": "2026-12-14",
-      "delay_days": 1,
+      "delay_days": 2,
       "data_type": "OBSERVED_PROXY",
       "fresh": true,
       "label": "US T-Bills",
@@ -413,7 +413,7 @@
       "max_drawdown": -37.56,
       "source": "https://query1.finance.yahoo.com/v8/finance/chart/MSFT?range=10y&interval=1d&events=history&includeAdjustedClose=true",
       "last_update": "2026-12-14",
-      "delay_days": 1,
+      "delay_days": 2,
       "data_type": "OBSERVED_PROXY",
       "fresh": true,
       "label": "Microsoft",
@@ -436,7 +436,7 @@
       "max_drawdown": -66.36,
       "source": "https://query1.finance.yahoo.com/v8/finance/chart/NVDA?range=10y&interval=1d&events=history&includeAdjustedClose=true",
       "last_update": "2026-12-14",
-      "delay_days": 1,
+      "delay_days": 2,
       "data_type": "OBSERVED_PROXY",
       "fresh": true,
       "label": "NVIDIA",
@@ -447,12 +447,12 @@
   },
   "macro": {
     "us10y": {
-      "price": 4.88,
-      "date": "2026-12-11",
-      "ret_1d": -0.05,
-      "ret_1m": -0.1,
-      "last_update": "2026-12-11",
-      "delay_days": 4,
+      "price": 4.86,
+      "date": "2026-12-14",
+      "ret_1d": -0.02,
+      "ret_1m": -0.24,
+      "last_update": "2026-12-14",
+      "delay_days": 2,
       "fresh": true,
       "label": "US 10Y Treasury Yield",
       "unit": "%",
@@ -460,12 +460,12 @@
       "data_type": "OBSERVED"
     },
     "us2y": {
-      "price": 4.74,
-      "date": "2026-12-11",
-      "ret_1d": -0.04,
-      "ret_1m": 0.01,
-      "last_update": "2026-12-11",
-      "delay_days": 4,
+      "price": 4.72,
+      "date": "2026-12-14",
+      "ret_1d": -0.02,
+      "ret_1m": -0.14,
+      "last_update": "2026-12-14",
+      "delay_days": 2,
       "fresh": true,
       "label": "US 2Y Treasury Yield",
       "unit": "%",
@@ -473,12 +473,12 @@
       "data_type": "OBSERVED"
     },
     "vix": {
-      "price": 23.25,
-      "date": "2026-12-11",
-      "ret_1d": -11.36,
-      "ret_1m": 24.33,
-      "last_update": "2026-12-11",
-      "delay_days": 4,
+      "price": 24.61,
+      "date": "2026-12-14",
+      "ret_1d": 5.85,
+      "ret_1m": 27.51,
+      "last_update": "2026-12-14",
+      "delay_days": 2,
       "fresh": true,
       "label": "VIX",
       "unit": "index",
@@ -491,7 +491,7 @@
       "ret_1d": -0.03,
       "ret_1m": 2.49,
       "last_update": "2026-12-11",
-      "delay_days": 4,
+      "delay_days": 5,
       "fresh": true,
       "label": "Broad US Dollar Index",
       "unit": "index",
@@ -500,10 +500,10 @@
     },
     "ecb_deposit": {
       "price": 2.5,
-      "date": "2026-12-14",
+      "date": "2026-12-15",
       "ret_1d": 0.0,
       "ret_1m": 0.0,
-      "last_update": "2026-12-14",
+      "last_update": "2026-12-15",
       "delay_days": 1,
       "fresh": true,
       "label": "ECB Deposit Facility Rate",
@@ -512,11 +512,11 @@
       "data_type": "OBSERVED"
     },
     "btc": {
-      "price": 45515.04,
-      "date": "2026-12-14",
-      "ret_1d": -0.41,
-      "ret_1m": -25.75,
-      "last_update": "2026-12-14",
+      "price": 44470.97,
+      "date": "2026-12-15",
+      "ret_1d": 0.53,
+      "ret_1m": -25.28,
+      "last_update": "2026-12-15",
       "delay_days": 1,
       "fresh": true,
       "label": "Bitcoin / USD",
@@ -527,7 +527,7 @@
   },
   "scores": {
     "global_equity": {
-      "score": 47,
+      "score": 46,
       "status": "EXPENSIVE / RISK HIGH",
       "evidence": "Strong",
       "coverage": 100,
@@ -536,7 +536,7 @@
         "trend": 35,
         "risk": 70,
         "entry": 62,
-        "macro": 50
+        "macro": 45
       },
       "methodology": {
         "momentum": 30,
@@ -557,7 +557,7 @@
         "trend": 35,
         "risk": 69,
         "entry": 62,
-        "macro": 50
+        "macro": 45
       },
       "methodology": {
         "momentum": 30,
@@ -578,7 +578,7 @@
         "trend": 35,
         "risk": 41,
         "entry": 62,
-        "macro": 50
+        "macro": 45
       },
       "methodology": {
         "momentum": 30,
@@ -590,7 +590,7 @@
       "note": "MODELLED score; valuation is not included unless a verified valuation feed is available."
     },
     "europe": {
-      "score": 50,
+      "score": 49,
       "status": "EXPENSIVE / RISK HIGH",
       "evidence": "Strong",
       "coverage": 100,
@@ -599,7 +599,7 @@
         "trend": 35,
         "risk": 80,
         "entry": 62,
-        "macro": 50
+        "macro": 45
       },
       "methodology": {
         "momentum": 30,
@@ -620,7 +620,7 @@
         "trend": 35,
         "risk": 36,
         "entry": 45,
-        "macro": 50
+        "macro": 45
       },
       "methodology": {
         "momentum": 30,
@@ -641,7 +641,7 @@
         "trend": 35,
         "risk": 0,
         "entry": 45,
-        "macro": 50
+        "macro": 45
       },
       "methodology": {
         "momentum": 30,
@@ -653,7 +653,7 @@
       "note": "MODELLED score; valuation is not included unless a verified valuation feed is available."
     },
     "gold": {
-      "score": 37,
+      "score": 38,
       "status": "EXPENSIVE / RISK HIGH",
       "evidence": "Strong",
       "coverage": 100,
@@ -662,7 +662,7 @@
         "trend": 35,
         "risk": 46,
         "entry": 45,
-        "macro": 44
+        "macro": 54
       },
       "methodology": {
         "momentum": 30,
