@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-18T19:39:12.980303+00:00",
+  "generated_at": "2026-12-18T23:32:18.159677+00:00",
   "evaluated_signals": 269,
   "hit_rate_positive_pct": 5.2,
-  "average_return_to_latest_pct": -6.12,
+  "average_return_to_latest_pct": -6.07,
   "note": "Early track record uses return from signal date to latest available close. Horizon-specific evaluation will populate as history accumulates."
 }

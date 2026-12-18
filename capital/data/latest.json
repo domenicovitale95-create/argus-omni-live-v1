@@ -1,12 +1,37 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-18T19:39:12.980303+00:00",
+  "generated_at": "2026-12-18T23:32:18.159677+00:00",
   "data_quality": {
-    "fresh_series": 18,
+    "fresh_series": 12,
     "total_series": 18,
-    "coverage_pct": 100,
-    "state": "STRONG",
-    "errors": [],
+    "coverage_pct": 67,
+    "state": "WEAK",
+    "errors": [
+      {
+        "series": "us10y",
+        "error": "HTTP Error 403: Forbidden"
+      },
+      {
+        "series": "us2y",
+        "error": "HTTP Error 403: Forbidden"
+      },
+      {
+        "series": "vix",
+        "error": "HTTP Error 403: Forbidden"
+      },
+      {
+        "series": "dollar",
+        "error": "HTTP Error 403: Forbidden"
+      },
+      {
+        "series": "ecb_deposit",
+        "error": "HTTP Error 403: Forbidden"
+      },
+      {
+        "series": "btc",
+        "error": "HTTP Error 403: Forbidden"
+      }
+    ],
     "rules": [
       "No synthetic price fabrication",
       "Stale fallback explicitly labelled",
@@ -61,27 +86,27 @@
         ]
       },
       {
-        "event": "Gold moved",
-        "move": -1.33,
-        "why_it_matters": "Safe-haven demand, real-rate expectations or USD dynamics may be shifting.",
-        "affected_assets": [
-          "gold"
-        ]
-      },
-      {
         "event": "Nasdaq moved",
-        "move": 1.26,
+        "move": 1.57,
         "why_it_matters": "Growth and duration-sensitive equities changed materially.",
         "affected_assets": [
           "nasdaq"
         ]
       },
       {
-        "event": "Global equities moved",
-        "move": 0.98,
-        "why_it_matters": "Broad risk appetite changed across global stocks.",
+        "event": "Gold moved",
+        "move": -1.53,
+        "why_it_matters": "Safe-haven demand, real-rate expectations or USD dynamics may be shifting.",
         "affected_assets": [
-          "global_equity"
+          "gold"
+        ]
+      },
+      {
+        "event": "S&P 500 moved",
+        "move": 1.15,
+        "why_it_matters": "US large caps shifted, affecting many global UCITS portfolios.",
+        "affected_assets": [
+          "sp500"
         ]
       }
     ],
@@ -117,13 +142,6 @@
       "score": 70,
       "status": "WATCH",
       "evidence": "Strong"
-    },
-    {
-      "id": "cash_eur",
-      "label": "Euro Cash",
-      "score": 70,
-      "status": "WATCH",
-      "evidence": "Moderate"
     },
     {
       "id": "treasuries",
@@ -170,7 +188,7 @@
     {
       "id": "gold",
       "label": "Gold",
-      "score": 39,
+      "score": 38,
       "status": "EXPENSIVE / RISK HIGH",
       "evidence": "Strong"
     },
@@ -191,17 +209,17 @@
   ],
   "market": {
     "global_equity": {
-      "price": 148.99,
+      "price": 149.01,
       "date": "2026-12-18",
-      "ret_1d": 0.98,
-      "ret_1m": -1.12,
-      "ret_3m": -7.95,
-      "ret_6m": -5.46,
-      "ret_1y": 7.52,
-      "vol_20d_ann": 28.55,
+      "ret_1d": 1.0,
+      "ret_1m": -1.11,
+      "ret_3m": -7.93,
+      "ret_6m": -5.44,
+      "ret_1y": 7.54,
+      "vol_20d_ann": 28.56,
       "sma_200": 153.91,
-      "distance_200dma": -3.2,
-      "drawdown_52w": -8.31,
+      "distance_200dma": -3.19,
+      "drawdown_52w": -8.29,
       "max_drawdown": -33.53,
       "source": "https://query1.finance.yahoo.com/v8/finance/chart/ACWI?range=10y&interval=1d&events=history&includeAdjustedClose=true",
       "last_update": "2026-12-18",
@@ -214,17 +232,17 @@
       "provider": "YAHOO"
     },
     "sp500": {
-      "price": 726.14,
+      "price": 727.39,
       "date": "2026-12-18",
-      "ret_1d": 0.97,
-      "ret_1m": -0.56,
-      "ret_3m": -6.12,
-      "ret_6m": -2.45,
-      "ret_1y": 8.15,
-      "vol_20d_ann": 29.87,
+      "ret_1d": 1.15,
+      "ret_1m": -0.38,
+      "ret_3m": -5.96,
+      "ret_6m": -2.28,
+      "ret_1y": 8.34,
+      "vol_20d_ann": 29.94,
       "sma_200": 735.88,
-      "distance_200dma": -1.32,
-      "drawdown_52w": -6.8,
+      "distance_200dma": -1.15,
+      "drawdown_52w": -6.64,
       "max_drawdown": -34.1,
       "source": "https://query1.finance.yahoo.com/v8/finance/chart/SPY?range=10y&interval=1d&events=history&includeAdjustedClose=true",
       "last_update": "2026-12-18",
@@ -237,17 +255,17 @@
       "provider": "YAHOO"
     },
     "nasdaq": {
-      "price": 675.78,
+      "price": 677.9,
       "date": "2026-12-18",
-      "ret_1d": 1.26,
-      "ret_1m": 2.47,
-      "ret_3m": -8.86,
-      "ret_6m": -8.42,
-      "ret_1y": 12.55,
-      "vol_20d_ann": 44.2,
-      "sma_200": 687.13,
-      "distance_200dma": -1.65,
-      "drawdown_52w": -11.04,
+      "ret_1d": 1.57,
+      "ret_1m": 2.79,
+      "ret_3m": -8.57,
+      "ret_6m": -8.14,
+      "ret_1y": 12.91,
+      "vol_20d_ann": 44.31,
+      "sma_200": 687.14,
+      "distance_200dma": -1.34,
+      "drawdown_52w": -10.76,
       "max_drawdown": -35.62,
       "source": "https://query1.finance.yahoo.com/v8/finance/chart/QQQ?range=10y&interval=1d&events=history&includeAdjustedClose=true",
       "last_update": "2026-12-18",
@@ -260,17 +278,17 @@
       "provider": "YAHOO"
     },
     "europe": {
-      "price": 82.81,
+      "price": 82.62,
       "date": "2026-12-18",
-      "ret_1d": -0.67,
-      "ret_1m": -3.55,
-      "ret_3m": -7.21,
-      "ret_6m": -6.17,
-      "ret_1y": 0.25,
-      "vol_20d_ann": 19.4,
+      "ret_1d": -0.89,
+      "ret_1m": -3.76,
+      "ret_3m": -7.42,
+      "ret_6m": -6.38,
+      "ret_1y": 0.02,
+      "vol_20d_ann": 19.5,
       "sma_200": 87.54,
-      "distance_200dma": -5.41,
-      "drawdown_52w": -11.14,
+      "distance_200dma": -5.62,
+      "drawdown_52w": -11.34,
       "max_drawdown": -41.57,
       "source": "https://query1.finance.yahoo.com/v8/finance/chart/VGK?range=10y&interval=1d&events=history&includeAdjustedClose=true",
       "last_update": "2026-12-18",
@@ -283,17 +301,17 @@
       "provider": "YAHOO"
     },
     "emerging": {
-      "price": 57.19,
+      "price": 57.05,
       "date": "2026-12-18",
-      "ret_1d": -0.6,
-      "ret_1m": -1.2,
-      "ret_3m": -16.92,
-      "ret_6m": -19.7,
-      "ret_1y": 8.72,
-      "vol_20d_ann": 44.82,
+      "ret_1d": -0.83,
+      "ret_1m": -1.43,
+      "ret_3m": -17.11,
+      "ret_6m": -19.88,
+      "ret_1y": 8.46,
+      "vol_20d_ann": 44.88,
       "sma_200": 63.62,
-      "distance_200dma": -10.12,
-      "drawdown_52w": -19.7,
+      "distance_200dma": -10.33,
+      "drawdown_52w": -19.88,
       "max_drawdown": -41.46,
       "source": "https://query1.finance.yahoo.com/v8/finance/chart/EEM?range=10y&interval=1d&events=history&includeAdjustedClose=true",
       "last_update": "2026-12-18",
@@ -306,17 +324,17 @@
       "provider": "YAHOO"
     },
     "semis": {
-      "price": 468.07,
+      "price": 470.61,
       "date": "2026-12-18",
-      "ret_1d": -0.04,
-      "ret_1m": 1.86,
-      "ret_3m": -21.47,
-      "ret_6m": -30.02,
-      "ret_1y": 37.98,
-      "vol_20d_ann": 92.86,
-      "sma_200": 528.13,
-      "distance_200dma": -11.37,
-      "drawdown_52w": -30.02,
+      "ret_1d": 0.5,
+      "ret_1m": 2.41,
+      "ret_3m": -21.04,
+      "ret_6m": -29.65,
+      "ret_1y": 38.72,
+      "vol_20d_ann": 92.84,
+      "sma_200": 528.14,
+      "distance_200dma": -10.89,
+      "drawdown_52w": -29.65,
       "max_drawdown": -45.3,
       "source": "https://query1.finance.yahoo.com/v8/finance/chart/SMH?range=10y&interval=1d&events=history&includeAdjustedClose=true",
       "last_update": "2026-12-18",
@@ -329,17 +347,17 @@
       "provider": "YAHOO"
     },
     "gold": {
-      "price": 334.68,
+      "price": 333.99,
       "date": "2026-12-18",
-      "ret_1d": -1.33,
-      "ret_1m": -1.91,
-      "ret_3m": -15.99,
-      "ret_6m": -12.98,
-      "ret_1y": -16.18,
-      "vol_20d_ann": 31.43,
+      "ret_1d": -1.53,
+      "ret_1m": -2.11,
+      "ret_3m": -16.16,
+      "ret_6m": -13.16,
+      "ret_1y": -16.35,
+      "vol_20d_ann": 31.55,
       "sma_200": 393.46,
-      "distance_200dma": -14.94,
-      "drawdown_52w": -32.51,
+      "distance_200dma": -15.11,
+      "drawdown_52w": -32.65,
       "max_drawdown": -34.89,
       "source": "https://query1.finance.yahoo.com/v8/finance/chart/GLD?range=10y&interval=1d&events=history&includeAdjustedClose=true",
       "last_update": "2026-12-18",
@@ -352,17 +370,17 @@
       "provider": "YAHOO"
     },
     "treasuries": {
-      "price": 90.94,
+      "price": 90.95,
       "date": "2026-12-18",
-      "ret_1d": -0.25,
-      "ret_1m": 0.3,
-      "ret_3m": -0.23,
-      "ret_6m": -3.26,
-      "ret_1y": -5.78,
-      "vol_20d_ann": 7.44,
+      "ret_1d": -0.24,
+      "ret_1m": 0.31,
+      "ret_3m": -0.22,
+      "ret_6m": -3.24,
+      "ret_1y": -5.77,
+      "vol_20d_ann": 7.43,
       "sma_200": 92.97,
-      "distance_200dma": -2.18,
-      "drawdown_52w": -7.19,
+      "distance_200dma": -2.17,
+      "drawdown_52w": -7.18,
       "max_drawdown": -27.74,
       "source": "https://query1.finance.yahoo.com/v8/finance/chart/IEF?range=10y&interval=1d&events=history&includeAdjustedClose=true",
       "last_update": "2026-12-18",
@@ -375,17 +393,17 @@
       "provider": "YAHOO"
     },
     "corp_bonds": {
-      "price": 103.26,
+      "price": 103.2,
       "date": "2026-12-18",
-      "ret_1d": -0.18,
-      "ret_1m": 0.11,
-      "ret_3m": -1.74,
-      "ret_6m": -5.07,
-      "ret_1y": -6.49,
-      "vol_20d_ann": 5.67,
+      "ret_1d": -0.24,
+      "ret_1m": 0.05,
+      "ret_3m": -1.8,
+      "ret_6m": -5.13,
+      "ret_1y": -6.55,
+      "vol_20d_ann": 5.71,
       "sma_200": 106.44,
-      "distance_200dma": -2.98,
-      "drawdown_52w": -7.57,
+      "distance_200dma": -3.04,
+      "drawdown_52w": -7.63,
       "max_drawdown": -29.37,
       "source": "https://query1.finance.yahoo.com/v8/finance/chart/LQD?range=10y&interval=1d&events=history&includeAdjustedClose=true",
       "last_update": "2026-12-18",
@@ -400,7 +418,7 @@
     "cash_proxy": {
       "price": 91.57,
       "date": "2026-12-18",
-      "ret_1d": 0.04,
+      "ret_1d": 0.03,
       "ret_1m": 0.01,
       "ret_3m": 0.0,
       "ret_6m": 0.0,
@@ -421,17 +439,17 @@
       "provider": "YAHOO"
     },
     "quality_stock": {
-      "price": 451.77,
+      "price": 452.15,
       "date": "2026-12-18",
-      "ret_1d": 2.86,
-      "ret_1m": -11.12,
-      "ret_3m": -9.94,
-      "ret_6m": 22.98,
-      "ret_1y": -5.11,
-      "vol_20d_ann": 38.98,
+      "ret_1d": 2.95,
+      "ret_1m": -11.04,
+      "ret_3m": -9.86,
+      "ret_6m": 23.09,
+      "ret_1y": -5.03,
+      "vol_20d_ann": 39.08,
       "sma_200": 449.39,
-      "distance_200dma": 0.53,
-      "drawdown_52w": -18.72,
+      "distance_200dma": 0.61,
+      "drawdown_52w": -18.65,
       "max_drawdown": -37.56,
       "source": "https://query1.finance.yahoo.com/v8/finance/chart/MSFT?range=10y&interval=1d&events=history&includeAdjustedClose=true",
       "last_update": "2026-12-18",
@@ -444,17 +462,17 @@
       "provider": "YAHOO"
     },
     "nvidia": {
-      "price": 139.21,
+      "price": 141.22,
       "date": "2026-12-18",
-      "ret_1d": 1.05,
-      "ret_1m": -7.78,
-      "ret_3m": -38.78,
-      "ret_6m": -33.28,
-      "ret_1y": -18.56,
-      "vol_20d_ann": 143.92,
-      "sma_200": 198.92,
-      "distance_200dma": -30.02,
-      "drawdown_52w": -41.81,
+      "ret_1d": 2.5,
+      "ret_1m": -6.45,
+      "ret_3m": -37.89,
+      "ret_6m": -32.32,
+      "ret_1y": -17.39,
+      "vol_20d_ann": 144.14,
+      "sma_200": 198.93,
+      "distance_200dma": -29.01,
+      "drawdown_52w": -40.97,
       "max_drawdown": -66.36,
       "source": "https://query1.finance.yahoo.com/v8/finance/chart/NVDA?range=10y&interval=1d&events=history&includeAdjustedClose=true",
       "last_update": "2026-12-18",
@@ -475,11 +493,13 @@
       "ret_1m": -0.22,
       "last_update": "2026-12-16",
       "delay_days": 2,
-      "fresh": true,
+      "fresh": false,
       "label": "US 10Y Treasury Yield",
       "unit": "%",
       "source": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DGS10",
-      "data_type": "OBSERVED"
+      "data_type": "STALE_LAST_KNOWN_GOOD",
+      "fallback": true,
+      "error": "HTTP Error 403: Forbidden"
     },
     "us2y": {
       "price": 4.71,
@@ -488,11 +508,13 @@
       "ret_1m": -0.12,
       "last_update": "2026-12-16",
       "delay_days": 2,
-      "fresh": true,
+      "fresh": false,
       "label": "US 2Y Treasury Yield",
       "unit": "%",
       "source": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DGS2",
-      "data_type": "OBSERVED"
+      "data_type": "STALE_LAST_KNOWN_GOOD",
+      "fallback": true,
+      "error": "HTTP Error 403: Forbidden"
     },
     "vix": {
       "price": 20.38,
@@ -501,11 +523,13 @@
       "ret_1m": -17.02,
       "last_update": "2026-12-17",
       "delay_days": 1,
-      "fresh": true,
+      "fresh": false,
       "label": "VIX",
       "unit": "index",
       "source": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=VIXCLS",
-      "data_type": "OBSERVED"
+      "data_type": "STALE_LAST_KNOWN_GOOD",
+      "fallback": true,
+      "error": "HTTP Error 403: Forbidden"
     },
     "dollar": {
       "price": 125.16,
@@ -514,11 +538,13 @@
       "ret_1m": 2.49,
       "last_update": "2026-12-11",
       "delay_days": 7,
-      "fresh": true,
+      "fresh": false,
       "label": "Broad US Dollar Index",
       "unit": "index",
       "source": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DTWEXBGS",
-      "data_type": "OBSERVED"
+      "data_type": "STALE_LAST_KNOWN_GOOD",
+      "fallback": true,
+      "error": "HTTP Error 403: Forbidden"
     },
     "ecb_deposit": {
       "price": 2.5,
@@ -527,11 +553,13 @@
       "ret_1m": 0.0,
       "last_update": "2026-12-18",
       "delay_days": 0,
-      "fresh": true,
+      "fresh": false,
       "label": "ECB Deposit Facility Rate",
       "unit": "%",
       "source": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=ECBDFR",
-      "data_type": "OBSERVED"
+      "data_type": "STALE_LAST_KNOWN_GOOD",
+      "fallback": true,
+      "error": "HTTP Error 403: Forbidden"
     },
     "btc": {
       "price": 45209.81,
@@ -540,11 +568,13 @@
       "ret_1m": -25.48,
       "last_update": "2026-12-17",
       "delay_days": 1,
-      "fresh": true,
+      "fresh": false,
       "label": "Bitcoin / USD",
       "unit": "USD",
       "source": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=CBBTCUSD",
-      "data_type": "OBSERVED"
+      "data_type": "STALE_LAST_KNOWN_GOOD",
+      "fallback": true,
+      "error": "HTTP Error 403: Forbidden"
     }
   },
   "scores": {
@@ -596,9 +626,9 @@
       "evidence": "Strong",
       "coverage": 100,
       "components": {
-        "momentum": 43,
+        "momentum": 44,
         "trend": 35,
-        "risk": 40,
+        "risk": 39,
         "entry": 78,
         "macro": 50
       },
@@ -617,7 +647,7 @@
       "evidence": "Strong",
       "coverage": 100,
       "components": {
-        "momentum": 38,
+        "momentum": 37,
         "trend": 35,
         "risk": 79,
         "entry": 62,
@@ -659,7 +689,7 @@
       "evidence": "Strong",
       "coverage": 100,
       "components": {
-        "momentum": 25,
+        "momentum": 26,
         "trend": 35,
         "risk": 0,
         "entry": 45,
@@ -675,7 +705,7 @@
       "note": "MODELLED score; valuation is not included unless a verified valuation feed is available."
     },
     "gold": {
-      "score": 39,
+      "score": 38,
       "status": "EXPENSIVE / RISK HIGH",
       "evidence": "Strong",
       "coverage": 100,
@@ -773,17 +803,10 @@
       "note": "No stock recommendation: verified fundamentals, valuation and earnings-revision feeds are not connected yet. Price/momentum data is shown for context only."
     },
     "cash_eur": {
-      "score": 70,
-      "status": "WATCH",
-      "evidence": "Moderate",
-      "coverage": 100,
-      "components": {
-        "short_rate": 70
-      },
-      "methodology": {
-        "ecb_deposit_rate_proxy": 100
-      },
-      "note": "MODELLED cash attractiveness using ECB deposit facility rate as a euro short-rate proxy; bank deposit rates may differ."
+      "score": null,
+      "status": "DATA INSUFFICIENT",
+      "evidence": "Weak",
+      "coverage": 0
     }
   },
   "sources": {
