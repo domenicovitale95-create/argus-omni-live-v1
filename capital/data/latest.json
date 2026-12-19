@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-19T11:53:21.989181+00:00",
+  "generated_at": "2026-12-19T16:55:37.989705+00:00",
   "data_quality": {
     "fresh_series": 14,
     "total_series": 18,
@@ -9,6 +9,10 @@
     "errors": [
       {
         "series": "us10y",
+        "error": "HTTP Error 403: Forbidden"
+      },
+      {
+        "series": "dollar",
         "error": "HTTP Error 403: Forbidden"
       },
       {
@@ -526,7 +530,9 @@
       "label": "Broad US Dollar Index",
       "unit": "index",
       "source": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DTWEXBGS",
-      "data_type": "OBSERVED"
+      "data_type": "STALE_LAST_KNOWN_GOOD",
+      "fallback": true,
+      "error": "HTTP Error 403: Forbidden"
     },
     "ecb_deposit": {
       "price": 2.5,
