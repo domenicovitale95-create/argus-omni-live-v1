@@ -1,18 +1,14 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-19T04:57:13.968863+00:00",
+  "generated_at": "2026-12-19T11:53:21.989181+00:00",
   "data_quality": {
-    "fresh_series": 13,
+    "fresh_series": 14,
     "total_series": 18,
-    "coverage_pct": 72,
+    "coverage_pct": 78,
     "state": "MODERATE",
     "errors": [
       {
         "series": "us10y",
-        "error": "HTTP Error 403: Forbidden"
-      },
-      {
-        "series": "us2y",
         "error": "HTTP Error 403: Forbidden"
       },
       {
@@ -494,19 +490,17 @@
       "error": "HTTP Error 403: Forbidden"
     },
     "us2y": {
-      "price": 4.71,
-      "date": "2026-12-16",
-      "ret_1d": 0.04,
-      "ret_1m": -0.12,
-      "last_update": "2026-12-16",
+      "price": 4.81,
+      "date": "2026-12-17",
+      "ret_1d": 0.1,
+      "ret_1m": 0.01,
+      "last_update": "2026-12-17",
       "delay_days": 2,
-      "fresh": false,
+      "fresh": true,
       "label": "US 2Y Treasury Yield",
       "unit": "%",
       "source": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DGS2",
-      "data_type": "STALE_LAST_KNOWN_GOOD",
-      "fallback": true,
-      "error": "HTTP Error 403: Forbidden"
+      "data_type": "OBSERVED"
     },
     "vix": {
       "price": 20.38,
