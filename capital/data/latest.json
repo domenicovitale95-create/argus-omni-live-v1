@@ -1,12 +1,24 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-20T17:12:25.815753+00:00",
+  "generated_at": "2026-12-20T21:28:23.206439+00:00",
   "data_quality": {
-    "fresh_series": 15,
+    "fresh_series": 13,
     "total_series": 18,
-    "coverage_pct": 83,
+    "coverage_pct": 72,
     "state": "MODERATE",
     "errors": [
+      {
+        "series": "us2y",
+        "error": "HTTP Error 403: Forbidden"
+      },
+      {
+        "series": "vix",
+        "error": "HTTP Error 403: Forbidden"
+      },
+      {
+        "series": "dollar",
+        "error": "HTTP Error 403: Forbidden"
+      },
       {
         "series": "ecb_deposit",
         "error": "HTTP Error 403: Forbidden"
@@ -490,11 +502,13 @@
       "ret_1m": 0.01,
       "last_update": "2026-12-17",
       "delay_days": 3,
-      "fresh": true,
+      "fresh": false,
       "label": "US 2Y Treasury Yield",
       "unit": "%",
       "source": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DGS2",
-      "data_type": "OBSERVED"
+      "data_type": "STALE_LAST_KNOWN_GOOD",
+      "fallback": true,
+      "error": "HTTP Error 403: Forbidden"
     },
     "vix": {
       "price": 20.38,
@@ -503,11 +517,13 @@
       "ret_1m": -17.02,
       "last_update": "2026-12-17",
       "delay_days": 3,
-      "fresh": true,
+      "fresh": false,
       "label": "VIX",
       "unit": "index",
       "source": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=VIXCLS",
-      "data_type": "OBSERVED"
+      "data_type": "STALE_LAST_KNOWN_GOOD",
+      "fallback": true,
+      "error": "HTTP Error 403: Forbidden"
     },
     "dollar": {
       "price": 125.16,
@@ -520,7 +536,9 @@
       "label": "Broad US Dollar Index",
       "unit": "index",
       "source": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DTWEXBGS",
-      "data_type": "OBSERVED"
+      "data_type": "STALE_LAST_KNOWN_GOOD",
+      "fallback": true,
+      "error": "HTTP Error 403: Forbidden"
     },
     "ecb_deposit": {
       "price": 2.5,
