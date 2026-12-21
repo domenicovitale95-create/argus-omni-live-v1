@@ -1,6 +1,6 @@
 {
   "asset_id": "quality_stock",
-  "generated_at": "2026-12-21T14:54:24.200263+00:00",
+  "generated_at": "2026-12-21T22:29:28.526727+00:00",
   "frequency": "monthly_close",
   "data": [
     {
@@ -485,7 +485,7 @@
     },
     {
       "date": "2026-12-21",
-      "price": 463.67
+      "price": 458.76
     }
   ]
 }
