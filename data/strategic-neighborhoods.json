@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-14T22:31:54.086Z",
+  "updatedAt": "2026-12-21T12:55:55.560Z",
   "status": "LIVE",
   "source": {
     "name": "Monitoring des Quartiers — IBSA / perspective.brussels / UrbIS",
@@ -20,1450 +20,1450 @@
       "name": "ALTITUDE 100",
       "nameNl": "HOOGTE 100",
       "center": {
-        "lng": 4.335544720182654,
-        "lat": 50.81598425633794
+        "lng": 4.335594575,
+        "lat": 50.815983345
       },
-      "areaM2": 457811.396100697
+      "areaM2": 448995
     },
     {
       "id": "58",
       "name": "ANDERLECHT CENTRE - WAYEZ",
       "nameNl": "ANDERLECHT CENTRUM - WAYEZ",
       "center": {
-        "lng": 4.3069114371281145,
-        "lat": 50.83781232119384
+        "lng": 4.306963265,
+        "lat": 50.837811195
       },
-      "areaM2": 730286.175345802
+      "areaM2": 735891
     },
     {
       "id": "10",
       "name": "ANNEESSENS",
       "nameNl": "ANNEESSENS",
       "center": {
-        "lng": 4.341152119671805,
-        "lat": 50.84452464634792
+        "lng": 4.3411516500000005,
+        "lat": 50.84452418
       },
-      "areaM2": 442457.734139025
+      "areaM2": 442487
     },
     {
       "id": "98",
       "name": "AUDERGHEM CENTRE",
       "nameNl": "OUDERGEM CENTRUM",
       "center": {
-        "lng": 4.429880556042358,
-        "lat": 50.81924118981928
+        "lng": 4.429868115,
+        "lat": 50.819239915
       },
-      "areaM2": 804446.295137929
+      "areaM2": 797163
     },
     {
       "id": "84",
       "name": "AVENUE LEOPOLD III",
       "nameNl": "LEOPOLD III LAAN",
       "center": {
-        "lng": 4.410283156238547,
-        "lat": 50.86890202674015
+        "lng": 4.409133995,
+        "lat": 50.86890143
       },
-      "areaM2": 1233384.33072446
+      "areaM2": 1222600
     },
     {
       "id": "50",
       "name": "BAS FOREST",
       "nameNl": "LAAG VORST",
       "center": {
-        "lng": 4.32843934858807,
-        "lat": 50.82496761149038
+        "lng": 4.32839087,
+        "lat": 50.824966345
       },
-      "areaM2": 791975.328179689
+      "areaM2": 791066
     },
     {
       "id": "70",
       "name": "BASILIQUE",
       "nameNl": "BASILIEK",
       "center": {
-        "lng": 4.324905008861318,
-        "lat": 50.86631865245746
+        "lng": 4.32490443,
+        "lat": 50.866311455
       },
-      "areaM2": 804132.861943193
+      "areaM2": 808132
     },
     {
       "id": "3",
       "name": "BEGUINAGE - DIXMUDE",
       "nameNl": "BEGIJNHOF - DIKSMUIDE",
       "center": {
-        "lng": 4.349774707004095,
-        "lat": 50.8548378908263
+        "lng": 4.34977448,
+        "lat": 50.85483704
       },
-      "areaM2": 380783.267925577
+      "areaM2": 380775
     },
     {
       "id": "67",
       "name": "BERCHEM SAINTE-AGATHE CENTRE",
       "nameNl": "SINT-AGATHA BERCHEM CENTRUM",
       "center": {
-        "lng": 4.294234420321781,
-        "lat": 50.866973633099946
+        "lng": 4.294234265,
+        "lat": 50.866972715
       },
-      "areaM2": 1788248.11429158
+      "areaM2": 1787998
     },
     {
       "id": "41",
       "name": "BERCKMANS - HOTEL DES MONNAIES",
       "nameNl": "BERCKMANS - MUNTHOF",
       "center": {
-        "lng": 4.350977585673438,
-        "lat": 50.83076096751506
+        "lng": 4.350977315,
+        "lat": 50.830759785
       },
-      "areaM2": 443425.031345468
+      "areaM2": 443360
     },
     {
       "id": "53",
       "name": "BIZET - ROUE - CERIA",
       "nameNl": "BIZET - RAD - COOVI",
       "center": {
-        "lng": 4.295157704245569,
-        "lat": 50.8193796359391
+        "lng": 4.2951570199999995,
+        "lat": 50.819458675
       },
-      "areaM2": 1787142.19871732
+      "areaM2": 1796137
     },
     {
       "id": "907",
       "name": "BOIS DE LA CAMBRE",
       "nameNl": "TER KAMERENBOS",
       "center": {
-        "lng": 4.378751373198181,
-        "lat": 50.806615539820136
+        "lng": 4.37875095,
+        "lat": 50.80661414
       },
-      "areaM2": 1253030.31082054
+      "areaM2": 1257030
     },
     {
       "id": "916",
       "name": "BOIS DU LAARBEEK - POELBOS",
       "nameNl": "LAARBEEKBOS - POELBOS",
       "center": {
-        "lng": 4.303079084782254,
-        "lat": 50.88244269110057
+        "lng": 4.30331305,
+        "lat": 50.882429265
       },
-      "areaM2": 1152367.40632875
+      "areaM2": 1130969
     },
     {
       "id": "103",
       "name": "BOITSFORT CENTRE",
       "nameNl": "BOSVOORDE CENTRUM",
       "center": {
-        "lng": 4.419976274917073,
-        "lat": 50.797668986657094
+        "lng": 4.42004529,
+        "lat": 50.79782408
       },
-      "areaM2": 1633847.71372256
+      "areaM2": 1609688
     },
     {
       "id": "56",
       "name": "BON AIR",
       "nameNl": "GOEDE LUCHT",
       "center": {
-        "lng": 4.277581978957853,
-        "lat": 50.83586411820173
+        "lng": 4.277581795,
+        "lat": 50.83588555
       },
-      "areaM2": 300719.045366283
+      "areaM2": 300464
     },
     {
       "id": "106",
       "name": "BOONDAEL",
       "nameNl": "BOONDAAL",
       "center": {
-        "lng": 4.388364214004015,
-        "lat": 50.807060360427094
+        "lng": 4.388363685,
+        "lat": 50.807161875
       },
-      "areaM2": 1457472.70593421
+      "areaM2": 1448245
     },
     {
       "id": "49",
       "name": "BOSNIE",
       "nameNl": "BOSNIE",
       "center": {
-        "lng": 4.33829313926652,
-        "lat": 50.828057575279985
+        "lng": 4.338292485,
+        "lat": 50.8280563
       },
-      "areaM2": 201627.060092603
+      "areaM2": 201469
     },
     {
       "id": "902",
       "name": "BOTANIQUE",
       "nameNl": "KRUIDTUIN",
       "center": {
-        "lng": 4.363424559945768,
-        "lat": 50.85469068978938
+        "lng": 4.3634113150000005,
+        "lat": 50.854689844999996
       },
-      "areaM2": 63920.4124487594
+      "areaM2": 64677
     },
     {
       "id": "93",
       "name": "BOULEVARD DE LA WOLUWE",
       "nameNl": "WOLUWELAAN",
       "center": {
-        "lng": 4.436238590960496,
-        "lat": 50.837884637200645
+        "lng": 4.436083525,
+        "lat": 50.837898595
       },
-      "areaM2": 1062080.34450854
+      "areaM2": 1058114
     },
     {
       "id": "43",
       "name": "BRUGMANN - LEPOUTRE",
       "nameNl": "BRUGMANN - LEPOUTRE",
       "center": {
-        "lng": 4.357290870816355,
-        "lat": 50.81901893429564
+        "lng": 4.357309825,
+        "lat": 50.819008815000004
       },
-      "areaM2": 1287886.13244836
+      "areaM2": 1273964
     },
     {
       "id": "60",
       "name": "BUFFON",
       "nameNl": "BUFFON",
       "center": {
-        "lng": 4.3011083381130035,
-        "lat": 50.841870469765965
+        "lng": 4.3011076,
+        "lat": 50.84186952
       },
-      "areaM2": 456493.187968008
+      "areaM2": 455909
     },
     {
       "id": "99",
       "name": "CHANT D'OISEAU",
       "nameNl": "VOGELZANG",
       "center": {
-        "lng": 4.416005837068935,
-        "lat": 50.82752668032628
+        "lng": 4.4160052400000005,
+        "lat": 50.827525495
       },
-      "areaM2": 1568991.83877595
+      "areaM2": 1531390
     },
     {
       "id": "33",
       "name": "CHASSE",
       "nameNl": "JACHT",
       "center": {
-        "lng": 4.390787663963423,
-        "lat": 50.82846716892716
+        "lng": 4.39078736,
+        "lat": 50.828466175
       },
-      "areaM2": 1060427.60522765
+      "areaM2": 1060412
     },
     {
       "id": "42",
       "name": "CHATELAIN",
       "nameNl": "KASTELEIN",
       "center": {
-        "lng": 4.360616352503719,
-        "lat": 50.828284216762235
+        "lng": 4.360544785,
+        "lat": 50.828282955
       },
-      "areaM2": 659812.801802849
+      "areaM2": 668315
     },
     {
       "id": "24",
       "name": "CHAUSSEE DE HAECHT",
       "nameNl": "HAACHTSE STEENWEG",
       "center": {
-        "lng": 4.373113405424554,
-        "lat": 50.859346340127175
+        "lng": 4.37311298,
+        "lat": 50.859345160000004
       },
-      "areaM2": 712676.550114663
+      "areaM2": 709619
     },
     {
       "id": "100",
       "name": "CHAUSSEE DE WAVRE - SAINT-JULIEN",
       "nameNl": "WAVERSESTEENWEG - SINT-JULIAAN",
       "center": {
-        "lng": 4.411222164567258,
-        "lat": 50.82220954068081
+        "lng": 4.411222005,
+        "lat": 50.82224828
       },
-      "areaM2": 1376765.18557555
+      "areaM2": 1373127
     },
     {
       "id": "44",
       "name": "CHURCHILL",
       "nameNl": "CHURCHILL",
       "center": {
-        "lng": 4.356394368654188,
-        "lat": 50.81114966241732
+        "lng": 4.35643108,
+        "lat": 50.811199314999996
       },
-      "areaM2": 1102464.94338201
+      "areaM2": 1099656
     },
     {
       "id": "701",
       "name": "CIMETIERE D'IXELLES",
       "nameNl": "KERKHOF ELSENE",
       "center": {
-        "lng": 4.393384668427467,
-        "lat": 50.81565280352648
+        "lng": 4.393468329999999,
+        "lat": 50.815451960000004
       },
-      "areaM2": 112266.798861195
+      "areaM2": 118059
     },
     {
       "id": "700",
       "name": "CIMETIERE DE BRUXELLES",
       "nameNl": "KERKHOF BRUSSEL",
       "center": {
-        "lng": 4.4175701195656885,
-        "lat": 50.868046499511294
+        "lng": 4.417502165,
+        "lat": 50.86805176
       },
-      "areaM2": 490633.171007811
+      "areaM2": 500069
     },
     {
       "id": "702",
       "name": "CIMETIERE SAINT-GILLES",
       "nameNl": "KERKHOF SINT-GILLIS",
       "center": {
-        "lng": 4.332396706960475,
-        "lat": 50.779157927794486
+        "lng": 4.3323589,
+        "lat": 50.77931709
       },
-      "areaM2": 238249.517654017
+      "areaM2": 243526
     },
     {
       "id": "903",
       "name": "CINQUANTENAIRE",
       "nameNl": "JUBELPARK",
       "center": {
-        "lng": 4.391371226375565,
-        "lat": 50.84099051669493
+        "lng": 4.391370795,
+        "lat": 50.84098955
       },
-      "areaM2": 384381.379940232
+      "areaM2": 384547
     },
     {
       "id": "23",
       "name": "COLIGNON",
       "nameNl": "COLIGNON",
       "center": {
-        "lng": 4.3776013773147655,
-        "lat": 50.869166224451476
+        "lng": 4.377601085,
+        "lat": 50.86916489
       },
-      "areaM2": 776950.684174197
+      "areaM2": 780026
     },
     {
       "id": "83",
       "name": "CONSCIENCE",
       "nameNl": "CONSCIENCE",
       "center": {
-        "lng": 4.402322915262314,
-        "lat": 50.871536850867884
+        "lng": 4.4023243149999995,
+        "lat": 50.87155636
       },
-      "areaM2": 490054.58396963
+      "areaM2": 489548
     },
     {
       "id": "11",
       "name": "CUREGHEM BARA",
       "nameNl": "KUREGEM BARA",
       "center": {
-        "lng": 4.332560774982559,
-        "lat": 50.83953985731566
+        "lng": 4.33256001,
+        "lat": 50.83953818
       },
-      "areaM2": 591459.746893704
+      "areaM2": 592184
     },
     {
       "id": "13",
       "name": "CUREGHEM ROSEE",
       "nameNl": "KUREGEM DAUW",
       "center": {
-        "lng": 4.3286705549171804,
-        "lat": 50.84480560169853
+        "lng": 4.32867031,
+        "lat": 50.844805
       },
-      "areaM2": 683460.593146128
+      "areaM2": 694035
     },
     {
       "id": "12",
       "name": "CUREGHEM VETERINAIRE",
       "nameNl": "KUREGEM VEEARTSENIJ",
       "center": {
-        "lng": 4.325352796282742,
-        "lat": 50.835015587817274
+        "lng": 4.325352175,
+        "lat": 50.835014380000004
       },
-      "areaM2": 670439.118807979
+      "areaM2": 669711
     },
     {
       "id": "26",
       "name": "DAILLY",
       "nameNl": "DAILLY",
       "center": {
-        "lng": 4.38630696613582,
-        "lat": 50.854220306363686
+        "lng": 4.386306635,
+        "lat": 50.854262274999996
       },
-      "areaM2": 882456.808511444
+      "areaM2": 882164
     },
     {
       "id": "2",
       "name": "DANSAERT",
       "nameNl": "DANSAERT",
       "center": {
-        "lng": 4.345093315764172,
-        "lat": 50.85081171880776
+        "lng": 4.34509262,
+        "lat": 50.85081057
       },
-      "areaM2": 532728.351185418
+      "areaM2": 532672
     },
     {
       "id": "802",
       "name": "DELTA",
       "nameNl": "DELTA",
       "center": {
-        "lng": 4.402563255196613,
-        "lat": 50.815861558575065
+        "lng": 4.4025629550000005,
+        "lat": 50.816150915
       },
-      "areaM2": 254261.094090851
+      "areaM2": 258828
     },
     {
       "id": "114",
       "name": "DIEWEG",
       "nameNl": "DIEWEG",
       "center": {
-        "lng": 4.3486790894971765,
-        "lat": 50.79235816790191
+        "lng": 4.348556905000001,
+        "lat": 50.792280765
       },
-      "areaM2": 1195246.25728793
+      "areaM2": 1186377
     },
     {
       "id": "900",
       "name": "DOMAINE ROYAL LAEKEN",
       "nameNl": "KONINKLIJK DOMEIN LAKEN",
       "center": {
-        "lng": 4.361036919415339,
-        "lat": 50.88505841793512
+        "lng": 4.3613826,
+        "lat": 50.88501177
       },
-      "areaM2": 2790259.92685357
+      "areaM2": 2812326
     },
     {
       "id": "105",
       "name": "DRIES",
       "nameNl": "DRIES",
       "center": {
-        "lng": 4.399962207596788,
-        "lat": 50.801538359977414
+        "lng": 4.399804675,
+        "lat": 50.80163873
       },
-      "areaM2": 1033797.81302449
+      "areaM2": 1017539
     },
     {
       "id": "14",
       "name": "DUCHESSE",
       "nameNl": "HERTOGIN",
       "center": {
-        "lng": 4.327899395140699,
-        "lat": 50.8490427946081
+        "lng": 4.3276548,
+        "lat": 50.849067815
       },
-      "areaM2": 371754.088255228
+      "areaM2": 363430
     },
     {
       "id": "39",
       "name": "ETANGS D'IXELLES",
       "nameNl": "VIJVERS VAN ELSENE",
       "center": {
-        "lng": 4.3726542462919085,
-        "lat": 50.82071273136063
+        "lng": 4.372619,
+        "lat": 50.820711495
       },
-      "areaM2": 831273.325251472
+      "areaM2": 854087
     },
     {
       "id": "37",
       "name": "FLAGEY - MALIBRAN",
       "nameNl": "FLAGEY - MALIBRAN",
       "center": {
-        "lng": 4.374856829347227,
-        "lat": 50.830845075447115
+        "lng": 4.374856100000001,
+        "lat": 50.830843725
       },
-      "areaM2": 652736.377838367
+      "areaM2": 652932
     },
     {
       "id": "906",
       "name": "FORET DE SOIGNES",
       "nameNl": "ZONIENWOUD",
       "center": {
-        "lng": 4.430564620283402,
-        "lat": 50.79375244256265
+        "lng": 4.430589855,
+        "lat": 50.793658074999996
       },
-      "areaM2": 17875860.7108116
+      "areaM2": 17939087
     },
     {
       "id": "110",
       "name": "FORT JACO",
       "nameNl": "FORT JACO",
       "center": {
-        "lng": 4.380163255009368,
-        "lat": 50.79309900658869
+        "lng": 4.3801868200000005,
+        "lat": 50.79312798
       },
-      "areaM2": 1287130.09484074
+      "areaM2": 1302387
     },
     {
       "id": "69",
       "name": "GANSHOREN CENTRE",
       "nameNl": "GANSHOREN CENTRUM",
       "center": {
-        "lng": 4.308621170329955,
-        "lat": 50.87356447907332
+        "lng": 4.3086207850000005,
+        "lat": 50.87356356
       },
-      "areaM2": 853129.305171802
+      "areaM2": 843772
     },
     {
       "id": "15",
       "name": "GARE DE L'OUEST",
       "nameNl": "WESTSTATION",
       "center": {
-        "lng": 4.32815607877613,
-        "lat": 50.852985382989374
+        "lng": 4.3281488800000005,
+        "lat": 50.85296706
       },
-      "areaM2": 516824.571243781
+      "areaM2": 515333
     },
     {
       "id": "81",
       "name": "GARE DE SCHAERBEEK",
       "nameNl": "SCHAARBEEK STATION",
       "center": {
-        "lng": 4.380715381215056,
-        "lat": 50.87602555840172
+        "lng": 4.38071464,
+        "lat": 50.875980415
       },
-      "areaM2": 373794.266421826
+      "areaM2": 373095
     },
     {
       "id": "804",
       "name": "GARE DU MIDI",
       "nameNl": "ZUIDSTATION",
       "center": {
-        "lng": 4.333501296092977,
-        "lat": 50.83459809279587
+        "lng": 4.3334894550000005,
+        "lat": 50.83459755
       },
-      "areaM2": 247497.123955997
+      "areaM2": 246543
     },
     {
       "id": "85",
       "name": "GARE JOSAPHAT",
       "nameNl": "JOSAPHAT STATION",
       "center": {
-        "lng": 4.399989224289815,
-        "lat": 50.86075064062841
+        "lng": 4.39998868,
+        "lat": 50.860627045
       },
-      "areaM2": 605182.66545152
+      "areaM2": 604909
     },
     {
       "id": "88",
       "name": "GEORGES HENRI",
       "nameNl": "GEORGES HENRI",
       "center": {
-        "lng": 4.413498660902295,
-        "lat": 50.844564937978916
+        "lng": 4.41349829,
+        "lat": 50.84456393
       },
-      "areaM2": 1155435.62182054
+      "areaM2": 1153754
     },
     {
       "id": "116",
       "name": "GLOBE",
       "nameNl": "GLOBE",
       "center": {
-        "lng": 4.337086553683558,
-        "lat": 50.8029021590878
+        "lng": 4.33708574,
+        "lat": 50.803051284999995
       },
-      "areaM2": 1457097.38566271
+      "areaM2": 1470945
     },
     {
       "id": "1",
       "name": "GRAND PLACE",
       "nameNl": "GROTE MARKT",
       "center": {
-        "lng": 4.352939666602039,
-        "lat": 50.84669432572997
+        "lng": 4.352939265,
+        "lat": 50.846693255000005
       },
-      "areaM2": 386644.641476385
+      "areaM2": 384625
     },
     {
       "id": "89",
       "name": "GRIBAUMONT",
       "nameNl": "GRIBAUMONT",
       "center": {
-        "lng": 4.4187963069709895,
-        "lat": 50.83877304468883
+        "lng": 4.418795380000001,
+        "lat": 50.838771515
       },
-      "areaM2": 1024463.20168724
+      "areaM2": 1023324
     },
     {
       "id": "78",
       "name": "HAREN",
       "nameNl": "HAREN",
       "center": {
-        "lng": 4.418718236467852,
-        "lat": 50.89355287744017
+        "lng": 4.418717285,
+        "lat": 50.893551795
       },
-      "areaM2": 1937563.01207175
+      "areaM2": 1943141
     },
     {
       "id": "47",
       "name": "HAUT SAINT-GILLES",
       "nameNl": "HOOG SINT-GILLIS",
       "center": {
-        "lng": 4.346717116848682,
-        "lat": 50.82588571576452
+        "lng": 4.3467169850000005,
+        "lat": 50.825884575
       },
-      "areaM2": 763524.441162224
+      "areaM2": 763008
     },
     {
       "id": "77",
       "name": "HEEMBEEK",
       "nameNl": "HEEMBEEK",
       "center": {
-        "lng": 4.385393617932425,
-        "lat": 50.89563452434477
+        "lng": 4.385393375,
+        "lat": 50.895827710000006
       },
-      "areaM2": 1935572.11577609
+      "areaM2": 1913300
     },
     {
       "id": "80",
       "name": "HELMET",
       "nameNl": "HELMET",
       "center": {
-        "lng": 4.387297007093055,
-        "lat": 50.87502591823265
+        "lng": 4.3872967549999995,
+        "lat": 50.875024935
       },
-      "areaM2": 711717.360971905
+      "areaM2": 712386
     },
     {
       "id": "73",
       "name": "HEYMBOSCH - AZ-JETTE",
       "nameNl": "HEYMBOSCH - AZ-JETTE",
       "center": {
-        "lng": 4.313813727720893,
-        "lat": 50.88661080007414
+        "lng": 4.313759415,
+        "lat": 50.886609925
       },
-      "areaM2": 1373485.31372383
+      "areaM2": 1398250
     },
     {
       "id": "74",
       "name": "HEYSEL",
       "nameNl": "HEIZEL",
       "center": {
-        "lng": 4.336688662906196,
-        "lat": 50.89376815363356
+        "lng": 4.336745175,
+        "lat": 50.89376724
       },
-      "areaM2": 2794371.54602681
+      "areaM2": 2793238
     },
     {
       "id": "38",
       "name": "HOPITAL ETTERBEEK - IXELLES",
       "nameNl": "HOSPITAAL ETTERBEEK - ELSENE",
       "center": {
-        "lng": 4.381033564256366,
-        "lat": 50.82321090205685
+        "lng": 4.381032675,
+        "lat": 50.82321005
       },
-      "areaM2": 680186.794021856
+      "areaM2": 680172
     },
     {
       "id": "64",
       "name": "HOPITAL FRANCAIS",
       "nameNl": "FRANS HOSPITAAL",
       "center": {
-        "lng": 4.311289892584753,
-        "lat": 50.86411728890094
+        "lng": 4.31128994,
+        "lat": 50.864116409999994
       },
-      "areaM2": 800888.553566888
+      "areaM2": 800312
     },
     {
       "id": "75",
       "name": "HOUBA",
       "nameNl": "HOUBA",
       "center": {
-        "lng": 4.342171139876648,
-        "lat": 50.88567048464086
+        "lng": 4.342170575,
+        "lat": 50.88566958
       },
-      "areaM2": 1204344.59252201
+      "areaM2": 1201693
     },
     {
       "id": "805",
       "name": "INDUSTRIE BIRMINGHAM",
       "nameNl": "INDUSTRIE BIRMINGHAM",
       "center": {
-        "lng": 4.321642728350458,
-        "lat": 50.84270259188641
+        "lng": 4.321678475000001,
+        "lat": 50.842701385
       },
-      "areaM2": 253559.700210645
+      "areaM2": 252445
     },
     {
       "id": "800",
       "name": "INDUSTRIE NORD",
       "nameNl": "INDUSTRIE NOORD",
       "center": {
-        "lng": 4.390991122373694,
-        "lat": 50.8922865027963
+        "lng": 4.39101767,
+        "lat": 50.892285385
       },
-      "areaM2": 6661371.47718253
+      "areaM2": 6679794
     },
     {
       "id": "801",
       "name": "INDUSTRIE OTAN",
       "nameNl": "INDUSTRIE NATO",
       "center": {
-        "lng": 4.422660934261602,
-        "lat": 50.880326947721215
+        "lng": 4.42265408,
+        "lat": 50.880307125
       },
-      "areaM2": 2441752.39125656
+      "areaM2": 2437133
     },
     {
       "id": "803",
       "name": "INDUSTRIE SUD",
       "nameNl": "INDUSTRIE ZUID",
       "center": {
-        "lng": 4.31193193647223,
-        "lat": 50.81741733672969
+        "lng": 4.31193098,
+        "lat": 50.81741693
       },
-      "areaM2": 3895481.7119933
+      "areaM2": 3903365
     },
     {
       "id": "72",
       "name": "JETTE CENTRE",
       "nameNl": "JETTE CENTRUM",
       "center": {
-        "lng": 4.324390716014078,
-        "lat": 50.87697618904126
+        "lng": 4.32438586,
+        "lat": 50.877057025
       },
-      "areaM2": 966043.99153946
+      "areaM2": 959236
     },
     {
       "id": "27",
       "name": "JOSAPHAT",
       "nameNl": "JOSAPHAT",
       "center": {
-        "lng": 4.388166454536927,
-        "lat": 50.85913064348873
+        "lng": 4.38816633,
+        "lat": 50.85912949
       },
-      "areaM2": 442889.663138707
+      "areaM2": 442687
     },
     {
       "id": "34",
       "name": "JOURDAN",
       "nameNl": "JOURDAN",
       "center": {
-        "lng": 4.381541124622134,
-        "lat": 50.834979510122885
+        "lng": 4.381522285000001,
+        "lat": 50.83497831
       },
-      "areaM2": 544162.91797461
+      "areaM2": 544300
     },
     {
       "id": "115",
       "name": "KALEVOET - MOENSBERG",
       "nameNl": "KALEVOET - MOENSBERG",
       "center": {
-        "lng": 4.3252223026751295,
-        "lat": 50.78839372048158
+        "lng": 4.325309225,
+        "lat": 50.78837865
       },
-      "areaM2": 2089528.67325329
+      "areaM2": 2079464
     },
     {
       "id": "92",
       "name": "KAPELLEVELD",
       "nameNl": "KAPELLEVELD",
       "center": {
-        "lng": 4.451939152209107,
-        "lat": 50.84815960164765
+        "lng": 4.452105545,
+        "lat": 50.848035995000004
       },
-      "areaM2": 1901990.78648285
+      "areaM2": 1899122
     },
     {
       "id": "63",
       "name": "KARREVELD",
       "nameNl": "KARREVELD",
       "center": {
-        "lng": 4.318623574981067,
-        "lat": 50.8556592621708
+        "lng": 4.31862317,
+        "lat": 50.85565819
       },
-      "areaM2": 787319.619627857
+      "areaM2": 788292
     },
     {
       "id": "17",
       "name": "KOEKELBERG",
       "nameNl": "KOEKELBERG",
       "center": {
-        "lng": 4.331607099427446,
-        "lat": 50.85994737881583
+        "lng": 4.33160718,
+        "lat": 50.859932555
       },
-      "areaM2": 351568.664941767
+      "areaM2": 350964
     },
     {
       "id": "65",
       "name": "KORENBEEK",
       "nameNl": "KORENBEEK",
       "center": {
-        "lng": 4.300737061854896,
-        "lat": 50.85802308324806
+        "lng": 4.300737105,
+        "lat": 50.858087705
       },
-      "areaM2": 757095.900586797
+      "areaM2": 757649
     },
     {
       "id": "112",
       "name": "KRIEKENPUT - HOMBORCH - VERREWINKEL",
       "nameNl": "KRIEKENPUT - HOMBORCH - VERREWINKEL",
       "center": {
-        "lng": 4.349043714636146,
-        "lat": 50.78073373938117
+        "lng": 4.34909396,
+        "lat": 50.780733095
       },
-      "areaM2": 1902167.32093161
+      "areaM2": 1966180
     },
     {
       "id": "40",
       "name": "LOUISE - LONGUE HAIE",
       "nameNl": "LOUIZA - LANGEHAAG",
       "center": {
-        "lng": 4.363292838106606,
-        "lat": 50.83043198156197
+        "lng": 4.36329221,
+        "lat": 50.830431004999994
       },
-      "areaM2": 431291.684322149
+      "areaM2": 414220
     },
     {
       "id": "62",
       "name": "MACHTENS",
       "nameNl": "MACHTENS",
       "center": {
-        "lng": 4.305709513233193,
-        "lat": 50.851936714570556
+        "lng": 4.30562256,
+        "lat": 50.851935565000005
       },
-      "areaM2": 1403384.26919809
+      "areaM2": 1407285
     },
     {
       "id": "8",
       "name": "MAROLLES",
       "nameNl": "MAROLLEN",
       "center": {
-        "lng": 4.348063087374703,
-        "lat": 50.83756988549137
+        "lng": 4.34807905,
+        "lat": 50.8375405
       },
-      "areaM2": 644386.93234853
+      "areaM2": 641981
     },
     {
       "id": "4",
       "name": "MARTYRS",
       "nameNl": "MARTELAARS",
       "center": {
-        "lng": 4.3579075415724216,
-        "lat": 50.85224131989337
+        "lng": 4.35790676,
+        "lat": 50.852240175
       },
-      "areaM2": 383526.143335188
+      "areaM2": 384398
     },
     {
       "id": "36",
       "name": "MATONGE",
       "nameNl": "MATONGE",
       "center": {
-        "lng": 4.366390986459312,
-        "lat": 50.83519477246581
+        "lng": 4.366339679999999,
+        "lat": 50.83519363
       },
-      "areaM2": 486244.085719764
+      "areaM2": 485998
     },
     {
       "id": "16",
       "name": "MOLENBEEK HISTORIQUE",
       "nameNl": "HISTORISCH MOLENBEEK",
       "center": {
-        "lng": 4.338489880382248,
-        "lat": 50.85588746623138
+        "lng": 4.3384470749999995,
+        "lat": 50.85596429
       },
-      "areaM2": 722954.750568012
+      "areaM2": 721326
     },
     {
       "id": "45",
       "name": "MOLIERE - LONGCHAMP",
       "nameNl": "MOLIERE - LONGCHAMP",
       "center": {
-        "lng": 4.343694349737238,
-        "lat": 50.81617200192878
+        "lng": 4.343558310000001,
+        "lat": 50.816170975
       },
-      "areaM2": 544339.712360061
+      "areaM2": 548970
     },
     {
       "id": "108",
       "name": "MONTJOIE - LANGEVELD",
       "nameNl": "MONTJOIE - LANGEVELD",
       "center": {
-        "lng": 4.356988442046216,
-        "lat": 50.80715594555124
+        "lng": 4.35698816,
+        "lat": 50.807154835
       },
-      "areaM2": 1119687.54482364
+      "areaM2": 1122232
     },
     {
       "id": "61",
       "name": "MOORTEBEEK - PETERBOS",
       "nameNl": "MOORTEBEEK - PETERBOS",
       "center": {
-        "lng": 4.290293721215518,
-        "lat": 50.845633953792515
+        "lng": 4.290293375,
+        "lat": 50.845617415
       },
-      "areaM2": 1095416.95968908
+      "areaM2": 1103990
     },
     {
       "id": "76",
       "name": "MUTSAARD",
       "nameNl": "MUTSAARD",
       "center": {
-        "lng": 4.361720859401512,
-        "lat": 50.89507296097389
+        "lng": 4.3617202200000005,
+        "lat": 50.895072075
       },
-      "areaM2": 1387627.40991961
+      "areaM2": 1387380
     },
     {
       "id": "55",
       "name": "NEERPEDE",
       "nameNl": "NEERPEDE",
       "center": {
-        "lng": 4.263840527878074,
-        "lat": 50.82593562896729
+        "lng": 4.263919534999999,
+        "lat": 50.825934634999996
       },
-      "areaM2": 3952267.49990536
+      "areaM2": 3883425
     },
     {
       "id": "5",
       "name": "NOTRE-DAME AUX NEIGES",
       "nameNl": "ONZE LIEVE VROUW TER SNEEUW",
       "center": {
-        "lng": 4.365187321648095,
-        "lat": 50.85067055976521
+        "lng": 4.36519761,
+        "lat": 50.85068074
       },
-      "areaM2": 299945.310970578
+      "areaM2": 299198
     },
     {
       "id": "109",
       "name": "OBSERVATOIRE",
       "nameNl": "OBSERVATORIUM",
       "center": {
-        "lng": 4.35945881286784,
-        "lat": 50.79987598734044
+        "lng": 4.359458050000001,
+        "lat": 50.799874645
       },
-      "areaM2": 1986632.67380561
+      "areaM2": 1984965
     },
     {
       "id": "86",
       "name": "PADUWA",
       "nameNl": "PADUWA",
       "center": {
-        "lng": 4.415674509393386,
-        "lat": 50.858973504862085
+        "lng": 4.4156729850000005,
+        "lat": 50.8589724
       },
-      "areaM2": 1154477.32495065
+      "areaM2": 1155901
     },
     {
       "id": "79",
       "name": "PAIX",
       "nameNl": "VREDE",
       "center": {
-        "lng": 4.399010568579712,
-        "lat": 50.87810772081417
+        "lng": 4.398915414999999,
+        "lat": 50.87810263
       },
-      "areaM2": 1203234.21934994
+      "areaM2": 1205015
     },
     {
       "id": "911",
       "name": "PARC ASTRID",
       "nameNl": "ASTRIDPARK",
       "center": {
-        "lng": 4.298190372698171,
-        "lat": 50.83301254890857
+        "lng": 4.298190225,
+        "lat": 50.83301118
       },
-      "areaM2": 164946.909979322
+      "areaM2": 164992
     },
     {
       "id": "917",
       "name": "PARC BAUDOUIN - DIELEGEMBOS",
       "nameNl": "BOUDEWIJNPARK - DIELEGEMBOS",
       "center": {
-        "lng": 4.327747306759908,
-        "lat": 50.88446524213032
+        "lng": 4.3275462000000005,
+        "lat": 50.884508249999996
       },
-      "areaM2": 474222.617883803
+      "areaM2": 477863
     },
     {
       "id": "905",
       "name": "PARC DE LA WOLUWE",
       "nameNl": "PARK VAN WOLUWE",
       "center": {
-        "lng": 4.431794838981535,
-        "lat": 50.82634246172785
+        "lng": 4.4315753749999995,
+        "lat": 50.82608526
       },
-      "areaM2": 1356159.89134637
+      "areaM2": 1395245
     },
     {
       "id": "910",
       "name": "PARC DES ETANGS",
       "nameNl": "VIJVERSPARK",
       "center": {
-        "lng": 4.28656141783059,
-        "lat": 50.82540154989029
+        "lng": 4.284786824999999,
+        "lat": 50.82549582
       },
-      "areaM2": 75439.2242435409
+      "areaM2": 95661
     },
     {
       "id": "909",
       "name": "PARC DUDEN - PARC DE FOREST",
       "nameNl": "DUDENPARK - PARK VAN VORST",
       "center": {
-        "lng": 4.3337461704019455,
-        "lat": 50.81932704575961
+        "lng": 4.333757845,
+        "lat": 50.81930978
       },
-      "areaM2": 486535.470788289
+      "areaM2": 484409
     },
     {
       "id": "915",
       "name": "PARC ELISABETH",
       "nameNl": "ELISABETHPARK",
       "center": {
-        "lng": 4.322112229739855,
-        "lat": 50.865630432261945
+        "lng": 4.32211195,
+        "lat": 50.865629705
       },
-      "areaM2": 230383.316245431
+      "areaM2": 225373
     },
     {
       "id": "912",
       "name": "PARC FORESTIER",
       "nameNl": "BOSPARK",
       "center": {
-        "lng": 4.3103342504439475,
-        "lat": 50.84126873748199
+        "lng": 4.310423285000001,
+        "lat": 50.841271605
       },
-      "areaM2": 46647.4369395226
+      "areaM2": 50793
     },
     {
       "id": "901",
       "name": "PARC JOSAPHAT",
       "nameNl": "JOSAPHATPARK",
       "center": {
-        "lng": 4.3878478458763075,
-        "lat": 50.86335816608426
+        "lng": 4.38784731,
+        "lat": 50.863356945
       },
-      "areaM2": 382254.721984059
+      "areaM2": 381516
     },
     {
       "id": "904",
       "name": "PARC LEOPOLD",
       "nameNl": "LEOPOLDPARK",
       "center": {
-        "lng": 4.377666984401662,
-        "lat": 50.838109141429726
+        "lng": 4.3776665,
+        "lat": 50.838106585
       },
-      "areaM2": 111780.879139592
+      "areaM2": 119831
     },
     {
       "id": "913",
       "name": "PARC MARIE-JOSE",
       "nameNl": "MARIE-JOSEPARK",
       "center": {
-        "lng": 4.318766869054035,
-        "lat": 50.85101279863515
+        "lng": 4.3187659,
+        "lat": 50.851011695
       },
-      "areaM2": 78547.1644183908
+      "areaM2": 78526
     },
     {
       "id": "908",
       "name": "PARC WOLVENDAEL",
       "nameNl": "WOLVENDAELPARK",
       "center": {
-        "lng": 4.344971747236961,
-        "lat": 50.79966674457032
+        "lng": 4.34493257,
+        "lat": 50.79974536
       },
-      "areaM2": 156179.200520053
+      "areaM2": 158444
     },
     {
       "id": "28",
       "name": "PLASKY",
       "nameNl": "PLASKY",
       "center": {
-        "lng": 4.396218141536302,
-        "lat": 50.85092587693097
+        "lng": 4.396217675,
+        "lat": 50.85092443
       },
-      "areaM2": 503104.830469504
+      "areaM2": 503122
     },
     {
       "id": "48",
       "name": "PORTE DE HAL",
       "nameNl": "HALLEPOORT",
       "center": {
-        "lng": 4.340117841630089,
-        "lat": 50.8324672603224
+        "lng": 4.34011775,
+        "lat": 50.832497605
       },
-      "areaM2": 532558.410240812
+      "areaM2": 532704
     },
     {
       "id": "30",
       "name": "PORTE TERVUEREN",
       "nameNl": "TERVURENSE POORT",
       "center": {
-        "lng": 4.397836945716713,
-        "lat": 50.84308837218398
+        "lng": 4.39783675,
+        "lat": 50.843086995
       },
-      "areaM2": 909931.59072173
+      "areaM2": 914697
     },
     {
       "id": "66",
       "name": "POTAARDE",
       "nameNl": "POTAARDE",
       "center": {
-        "lng": 4.286988349362713,
-        "lat": 50.861540249833304
+        "lng": 4.2869885,
+        "lat": 50.861539515
       },
-      "areaM2": 652775.489073809
+      "areaM2": 652889
     },
     {
       "id": "97",
       "name": "PUTDAAL",
       "nameNl": "PUTDAAL",
       "center": {
-        "lng": 4.44036247641942,
-        "lat": 50.821899173451065
+        "lng": 4.440361655,
+        "lat": 50.821898239999996
       },
-      "areaM2": 778703.023428366
+      "areaM2": 772016
     },
     {
       "id": "22",
       "name": "QUARTIER BRABANT",
       "nameNl": "BRABANTWIJK",
       "center": {
-        "lng": 4.36605264568541,
-        "lat": 50.863177839331684
+        "lng": 4.36605187,
+        "lat": 50.863153194999995
       },
-      "areaM2": 782508.827860398
+      "areaM2": 780722
     },
     {
       "id": "35",
       "name": "QUARTIER EUROPEEN",
       "nameNl": "EUROPAWIJK",
       "center": {
-        "lng": 4.374438500002567,
-        "lat": 50.84119733080344
+        "lng": 4.374437755000001,
+        "lat": 50.84121673
       },
-      "areaM2": 969739.683524613
+      "areaM2": 961435
     },
     {
       "id": "18",
       "name": "QUARTIER MARITIME",
       "nameNl": "HAVENWIJK",
       "center": {
-        "lng": 4.346450179569459,
-        "lat": 50.86543611831674
+        "lng": 4.346450154999999,
+        "lat": 50.865435225
       },
-      "areaM2": 1738254.32715362
+      "areaM2": 1740561
     },
     {
       "id": "21",
       "name": "QUARTIER NORD",
       "nameNl": "NOORDWIJK",
       "center": {
-        "lng": 4.361864559618912,
-        "lat": 50.865147433211426
+        "lng": 4.36186409,
+        "lat": 50.865146319999994
       },
-      "areaM2": 1313338.99642435
+      "areaM2": 1309129
     },
     {
       "id": "6",
       "name": "QUARTIER ROYAL",
       "nameNl": "KONINGSWIJK",
       "center": {
-        "lng": 4.362081248882108,
-        "lat": 50.845265811318285
+        "lng": 4.362080705,
+        "lat": 50.84509362
       },
-      "areaM2": 701173.441516306
+      "areaM2": 707287
     },
     {
       "id": "87",
       "name": "REYERS",
       "nameNl": "REYERS",
       "center": {
-        "lng": 4.405968248081165,
-        "lat": 50.853298668139445
+        "lng": 4.405967835,
+        "lat": 50.853297345
       },
-      "areaM2": 596553.731580204
+      "areaM2": 596525
     },
     {
       "id": "90",
       "name": "ROODEBEEK - CONSTELLATIONS",
       "nameNl": "ROODEBEEK - STERREBEELDEN",
       "center": {
-        "lng": 4.42543315343077,
-        "lat": 50.84884584757637
+        "lng": 4.425432735,
+        "lat": 50.84885696
       },
-      "areaM2": 1546693.94632078
+      "areaM2": 1549461
     },
     {
       "id": "7",
       "name": "SABLON",
       "nameNl": "ZAVEL",
       "center": {
-        "lng": 4.357469128596791,
-        "lat": 50.839600206291
+        "lng": 4.35748215,
+        "lat": 50.83959507
       },
-      "areaM2": 463600.348523628
+      "areaM2": 459397
     },
     {
       "id": "118",
       "name": "SAINT-DENIS - NEERSTALLE",
       "nameNl": "SINT-DENIJS - NEERSTALLE",
       "center": {
-        "lng": 4.317386526760255,
-        "lat": 50.806706061889784
+        "lng": 4.317348975,
+        "lat": 50.80664461
       },
-      "areaM2": 808559.803978451
+      "areaM2": 800999
     },
     {
       "id": "113",
       "name": "SAINT-JOB KAUWBERG",
       "nameNl": "SINT-JOB KAUWBERG",
       "center": {
-        "lng": 4.358916024956153,
-        "lat": 50.786982933746515
+        "lng": 4.358808939999999,
+        "lat": 50.786981819999994
       },
-      "areaM2": 2175616.14678179
+      "areaM2": 2169805
     },
     {
       "id": "25",
       "name": "SAINT-JOSSE CENTRE",
       "nameNl": "SINT-JOOST CENTRUM",
       "center": {
-        "lng": 4.3748721146018426,
-        "lat": 50.85192763845622
+        "lng": 4.37487162,
+        "lat": 50.851926945
       },
-      "areaM2": 614016.577693136
+      "areaM2": 613974
     },
     {
       "id": "31",
       "name": "SAINT-MICHEL",
       "nameNl": "SINT-MICHIEL",
       "center": {
-        "lng": 4.407434120603336,
-        "lat": 50.833042031612365
+        "lng": 4.40779162,
+        "lat": 50.832912205
       },
-      "areaM2": 723447.471566702
+      "areaM2": 718979
     },
     {
       "id": "96",
       "name": "SAINT-PAUL",
       "nameNl": "SINT-PAULUS",
       "center": {
-        "lng": 4.449848663388227,
-        "lat": 50.82994478787769
+        "lng": 4.44988648,
+        "lat": 50.829936625
       },
-      "areaM2": 1785048.06725977
+      "areaM2": 1795368
     },
     {
       "id": "32",
       "name": "SAINT-PIERRE",
       "nameNl": "SINT-PIETER",
       "center": {
-        "lng": 4.394480609244365,
-        "lat": 50.83366509314939
+        "lng": 4.394413375,
+        "lat": 50.83366379500001
       },
-      "areaM2": 810620.891375619
+      "areaM2": 812482
     },
     {
       "id": "95",
       "name": "SAINTE-ALIX - JOLI BOIS",
       "nameNl": "SINTE-ALEIDIS - MOOIBOS",
       "center": {
-        "lng": 4.465255236867679,
-        "lat": 50.82883200369554
+        "lng": 4.4654827699999995,
+        "lat": 50.828857729999996
       },
-      "areaM2": 989876.740468431
+      "areaM2": 983266
     },
     {
       "id": "57",
       "name": "SCHERDEMAEL",
       "nameNl": "SCHERDEMAAL",
       "center": {
-        "lng": 4.2897117976455075,
-        "lat": 50.83136730520338
+        "lng": 4.289078925,
+        "lat": 50.831400439999996
       },
-      "areaM2": 1063630.01515873
+      "areaM2": 1132204
     },
     {
       "id": "59",
       "name": "SCHEUT",
       "nameNl": "SCHEUT",
       "center": {
-        "lng": 4.309522440017484,
-        "lat": 50.84396241365175
+        "lng": 4.309521835,
+        "lat": 50.84396124
       },
-      "areaM2": 943247.718255464
+      "areaM2": 938941
     },
     {
       "id": "914",
       "name": "SCHEUTBOS",
       "nameNl": "SCHEUTBOS",
       "center": {
-        "lng": 4.2918565717845825,
-        "lat": 50.852322945249725
+        "lng": 4.291371874999999,
+        "lat": 50.852423265
       },
-      "areaM2": 456339.47222643
+      "areaM2": 428196
     },
     {
       "id": "29",
       "name": "SQUARES",
       "nameNl": "SQUARES",
       "center": {
-        "lng": 4.381321431543861,
-        "lat": 50.847609106562004
+        "lng": 4.381320915,
+        "lat": 50.847608015
       },
-      "areaM2": 804723.592014703
+      "areaM2": 804537
     },
     {
       "id": "9",
       "name": "STALINGRAD",
       "nameNl": "STALINGRAD",
       "center": {
-        "lng": 4.346173110771069,
-        "lat": 50.842695278041106
+        "lng": 4.346172535,
+        "lat": 50.842648870000005
       },
-      "areaM2": 241765.527331183
+      "areaM2": 244266
     },
     {
       "id": "94",
       "name": "STOCKEL",
       "nameNl": "STOKKEL",
       "center": {
-        "lng": 4.455386902841427,
-        "lat": 50.83748580465108
+        "lng": 4.455386145,
+        "lat": 50.83752274
       },
-      "areaM2": 1514613.79487951
+      "areaM2": 1518650
     },
     {
       "id": "82",
       "name": "TERDELT",
       "nameNl": "TERDELT",
       "center": {
-        "lng": 4.39141215186065,
-        "lat": 50.86630450806551
+        "lng": 4.3915268350000005,
+        "lat": 50.866303509999995
       },
-      "areaM2": 672086.000041552
+      "areaM2": 672322
     },
     {
       "id": "102",
       "name": "TRANSVAAL",
       "nameNl": "TRANSVAAL",
       "center": {
-        "lng": 4.436523690484835,
-        "lat": 50.80641723514663
+        "lng": 4.43652297,
+        "lat": 50.80643968
       },
-      "areaM2": 1229099.2804911
+      "areaM2": 1192811
     },
     {
       "id": "101",
       "name": "TROIS TILLEULS",
       "nameNl": "DRIE LINDEN",
       "center": {
-        "lng": 4.418289760229436,
-        "lat": 50.80695212613953
+        "lng": 4.41828918,
+        "lat": 50.806932384999996
       },
-      "areaM2": 1010317.08692281
+      "areaM2": 1010392
     },
     {
       "id": "107",
       "name": "UNIVERSITE",
       "nameNl": "UNIVERSITEITSWIJK",
       "center": {
-        "lng": 4.391129374993463,
-        "lat": 50.818782934293935
+        "lng": 4.391129,
+        "lat": 50.81878202
       },
-      "areaM2": 1250349.18392977
+      "areaM2": 1250721
     },
     {
       "id": "91",
       "name": "VAL D'OR",
       "nameNl": "GULLEDELLE",
       "center": {
-        "lng": 4.433383504980916,
-        "lat": 50.85530640230403
+        "lng": 4.433382855,
+        "lat": 50.85528421
       },
-      "areaM2": 1649536.77943063
+      "areaM2": 1650593
     },
     {
       "id": "51",
       "name": "VAN VOLXEM - VAN HAELEN",
       "nameNl": "VAN VOLXEM - VAN HAELEN",
       "center": {
-        "lng": 4.329804063585495,
-        "lat": 50.816161607202964
+        "lng": 4.329803575,
+        "lat": 50.81614673
       },
-      "areaM2": 841766.487888597
+      "areaM2": 844989
     },
     {
       "id": "52",
       "name": "VEEWEYDE - AURORE",
       "nameNl": "VEEWEIDE - AURORE",
       "center": {
-        "lng": 4.305590957227755,
-        "lat": 50.83077919317503
+        "lng": 4.3055906450000005,
+        "lat": 50.830777815000005
       },
-      "areaM2": 915265.358089096
+      "areaM2": 908054
     },
     {
       "id": "20",
       "name": "VIEUX LAEKEN EST",
       "nameNl": "OUD LAKEN OOST",
       "center": {
-        "lng": 4.352318822694019,
-        "lat": 50.875819788411036
+        "lng": 4.352272064999999,
+        "lat": 50.87584806
       },
-      "areaM2": 1049548.62337363
+      "areaM2": 1040098
     },
     {
       "id": "19",
       "name": "VIEUX LAEKEN OUEST",
       "nameNl": "OUD LAKEN WEST",
       "center": {
-        "lng": 4.342869456935186,
-        "lat": 50.875990668613184
+        "lng": 4.342830660000001,
+        "lat": 50.875988344999996
       },
-      "areaM2": 498164.868781328
+      "areaM2": 495999
     },
     {
       "id": "68",
       "name": "VILLAS DE GANSHOREN",
       "nameNl": "VILLA'S VAN GANSHOREN",
       "center": {
-        "lng": 4.304143342204094,
-        "lat": 50.87516034061034
+        "lng": 4.30412422,
+        "lat": 50.875186045
       },
-      "areaM2": 775198.040021024
+      "areaM2": 784614
     },
     {
       "id": "111",
       "name": "VIVIER D'OIE",
       "nameNl": "DIESDELLE",
       "center": {
-        "lng": 4.369486425994464,
-        "lat": 50.778550542683014
+        "lng": 4.36951043,
+        "lat": 50.778483115
       },
-      "areaM2": 2505833.23172035
+      "areaM2": 2455812
     },
     {
       "id": "54",
       "name": "VOGELENZANG - ERASME",
       "nameNl": "VOGELENZANG - ERASMUS",
       "center": {
-        "lng": 4.276904844698295,
-        "lat": 50.81522882438499
+        "lng": 4.277062600000001,
+        "lat": 50.815397595
       },
-      "areaM2": 2448806.40589262
+      "areaM2": 2439491
     },
     {
       "id": "117",
       "name": "VOSSEGAT - ROOSENDAAL",
       "nameNl": "VOSSEGAT - ROOSENDAAL",
       "center": {
-        "lng": 4.328792765891277,
-        "lat": 50.80490599670503
+        "lng": 4.328792075,
+        "lat": 50.804904719999996
       },
-      "areaM2": 1010964.3075623
+      "areaM2": 1008288
     },
     {
       "id": "104",
       "name": "WATERMAEL CENTRE",
       "nameNl": "WATERMAAL CENTRUM",
       "center": {
-        "lng": 4.408598553319347,
-        "lat": 50.80527298682996
+        "lng": 4.40859801,
+        "lat": 50.805271805000004
       },
-      "areaM2": 1729024.38042902
+      "areaM2": 1730613
     },
     {
       "id": "71",
       "name": "WOESTE",
       "nameNl": "WOESTE",
       "center": {
-        "lng": 4.333211964058066,
-        "lat": 50.87308023677278
+        "lng": 4.333211995,
+        "lat": 50.873079335
       },
-      "areaM2": 1060530.43761973
+      "areaM2": 1060543
     }
   ]
 }
