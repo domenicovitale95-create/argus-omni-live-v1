@@ -1,6 +1,6 @@
 {
   "asset_id": "cash_proxy",
-  "generated_at": "2026-12-21T05:15:14.631396+00:00",
+  "generated_at": "2026-12-21T14:54:24.200263+00:00",
   "frequency": "monthly_close",
   "data": [
     {
@@ -484,8 +484,8 @@
       "price": 91.67
     },
     {
-      "date": "2026-12-18",
-      "price": 91.57
+      "date": "2026-12-21",
+      "price": 91.5801
     }
   ]
 }
