@@ -1,6 +1,6 @@
 {
   "asset_id": "nasdaq",
-  "generated_at": "2026-12-23T14:47:20.738953+00:00",
+  "generated_at": "2026-12-23T20:33:25.229440+00:00",
   "frequency": "monthly_close",
   "data": [
     {
@@ -485,7 +485,7 @@
     },
     {
       "date": "2026-12-23",
-      "price": 672.435
+      "price": 675.53
     }
   ]
 }
