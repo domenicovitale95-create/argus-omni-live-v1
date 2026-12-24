@@ -11,7 +11,7 @@
     "test:prematch": "node tests/argus-prematch-only-regression.mjs"
   },
   "dependencies": {
-    "@vercel/blob": "^2.8.0",
+    "@vercel/blob": "^3.0.0",
     "web-push": "3.6.7",
     "@vercel/functions": "^3.0.0"
   }
