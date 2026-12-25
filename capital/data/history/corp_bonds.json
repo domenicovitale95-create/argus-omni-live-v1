@@ -1,6 +1,6 @@
 {
   "asset_id": "corp_bonds",
-  "generated_at": "2026-12-25T02:23:02.582395+00:00",
+  "generated_at": "2026-12-25T10:12:40.763458+00:00",
   "frequency": "monthly_close",
   "data": [
     {
@@ -484,8 +484,8 @@
       "price": 103.97
     },
     {
-      "date": "2026-12-23",
-      "price": 103.03
+      "date": "2026-12-24",
+      "price": 103.04
     }
   ]
 }
