@@ -1,6 +1,6 @@
 {
   "asset_id": "global_equity",
-  "generated_at": "2026-12-24T21:55:52.114635+00:00",
+  "generated_at": "2026-12-25T02:23:02.582395+00:00",
   "frequency": "monthly_close",
   "data": [
     {
@@ -484,8 +484,8 @@
       "price": 151.55
     },
     {
-      "date": "2026-12-24",
-      "price": 151.95
+      "date": "2026-12-23",
+      "price": 150.76
     }
   ]
 }
