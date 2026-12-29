@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-29T00:57:00.628796+00:00",
+  "generated_at": "2026-12-29T08:05:44.815340+00:00",
   "data_quality": {
     "fresh_series": 18,
     "total_series": 18,
@@ -534,12 +534,12 @@
       "data_type": "OBSERVED"
     },
     "btc": {
-      "price": 49226.34,
-      "date": "2026-12-27",
-      "ret_1d": -0.05,
-      "ret_1m": 3.86,
-      "last_update": "2026-12-27",
-      "delay_days": 2,
+      "price": 48806.21,
+      "date": "2026-12-28",
+      "ret_1d": -0.32,
+      "ret_1m": 3.22,
+      "last_update": "2026-12-28",
+      "delay_days": 1,
       "fresh": true,
       "label": "Bitcoin / USD",
       "unit": "USD",
