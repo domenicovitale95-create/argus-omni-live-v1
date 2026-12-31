@@ -1,6 +1,6 @@
 {
   "asset_id": "nvidia",
-  "generated_at": "2026-12-31T16:16:18.555361+00:00",
+  "generated_at": "2026-12-31T22:36:15.138430+00:00",
   "frequency": "monthly_close",
   "data": [
     {
@@ -481,7 +481,7 @@
     },
     {
       "date": "2026-12-31",
-      "price": 134.95
+      "price": 134.85
     }
   ]
 }
