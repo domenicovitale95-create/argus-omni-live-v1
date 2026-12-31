@@ -1,6 +1,6 @@
 {
   "asset_id": "treasuries",
-  "generated_at": "2026-12-31T07:51:56.994966+00:00",
+  "generated_at": "2026-12-31T16:16:18.555361+00:00",
   "frequency": "monthly_close",
   "data": [
     {
@@ -480,8 +480,8 @@
       "price": 91.63
     },
     {
-      "date": "2026-12-30",
-      "price": 90.54
+      "date": "2026-12-31",
+      "price": 89.86
     }
   ]
 }
